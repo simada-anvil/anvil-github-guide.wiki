@@ -10,15 +10,14 @@ Gitを使う場合はほぼほぼ最初にインストールすることにな�
 下記サイトにアクセスし、Git for Windowsをダウンロードしてください。<br><br>
 [Git For Windows](https://gitforwindows.org/)<br><br>
 ※下記をクリックすることでダウンロードが始まります。  
-![ダウンロードが始まります。](anvil-github-guide/wiki/image/GitForWindowsDownLoad.png)
+<img src="https://github.com/simada-anvil/anvil-github-guide/blob/main/wiki/image/GitForWindowsDownLoad.png" width="30%" alt="ダウンロードが始まります。">
 <br><br>
 
 ## 2. Git for Windowsのインストール
 ダウンロードされたインストーラー↓を起動してください。  
 始まった後は「2-1.」「2-2.」以外はNextで進めて大丈夫です。
 <br><br>
-
-![インストールが始まります。](fff)  
+<img src="https://github.com/simada-anvil/anvil-github-guide/blob/main/wiki/image/GitForWIndowInstallStart.png" width="60%" alt="インストールが始まります。">
 <br>
 
 ### 2-1.環境変数の設定有無  
@@ -27,7 +26,7 @@ GitをOS環境変数に追加するかどうかの設定です。
 環境変数に追加することでコマンドプロンプトやPowerShellでもGitが使用できるようになります。<br><br>
 
 * 2番目の「Git from the command line and also from 3rd-party software」を選択してください。  
-![環境変数追加](fff)  
+<img src="https://github.com/simada-anvil/anvil-github-guide/blob/main/wiki/image/GitForWIndowsBash.png" width="30%" alt="環境変数追加"><br><br>
 ※1番目の設定を選択するとGit for windowsに同梱されているツール(Git Bash)のみで使用可能になります。  
 環境変数に追加したくない(複数のGit環境をインストールするとか)時は使うことがあると思います。
 <br><br>
@@ -41,7 +40,7 @@ GitをOS環境変数に追加するかどうかの設定です。
 今回は設定3で統一することにします。<br><br>
 
 * 3番目の「Checkout as-is, commit as-is」を選択してください。  
-![チェックアウト、コミット時改行設定](fff)<br><br>
+<img src="https://github.com/simada-anvil/anvil-github-guide/blob/main/wiki/image/GitForWindowsNoCrLf.png" width="30%" alt="環境変数追加"><br><br>
 
 1. Checkout Windows-style, commit linux-style line endings  
 ソース変更時にCrlfに全変換し、コミット時にlfに変換する設定です。  
@@ -56,4 +55,4 @@ GitをOS環境変数に追加するかどうかの設定です。
 
 ### 2-3.インストール完了
 以降はNextで進めて大丈夫で、下記が表示されたらインストール完了です。  
-![インストール完了](fff)<br><br>
+<img src="https://github.com/simada-anvil/anvil-github-guide/blob/main/wiki/image/GitForWindowsEnd.png" width="30%" alt="環境変数追加"><br><br>
