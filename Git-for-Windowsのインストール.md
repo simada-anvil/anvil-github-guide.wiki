@@ -10,7 +10,7 @@ Gitを使う場合はほぼほぼ最初にインストールすることにな�
 下記サイトにアクセスし、Git for Windowsをダウンロードしてください。<br><br>
 [Git For Windows](https://gitforwindows.org/)<br><br>
 ※下記をクリックすることでダウンロードが始まります。  
-![ダウンロードが始まります。](wiki/image/GitForWindowsDownLoad.png)
+![ダウンロードが始まります。](anvil-github-guide/wiki/image/GitForWindowsDownLoad.png)
 <br><br>
 
 ## 2. Git for Windowsのインストール
