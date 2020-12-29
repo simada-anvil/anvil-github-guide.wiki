@@ -39,5 +39,5 @@ GitHub自体にもGitと同様のバージョン管理機能を持ち、
 <br><br>
   
 ## もくじ
-### [1. Git for windowsのインストール](Git for windowsのインストール)
+### [[1. Git for windowsのインストール|Git for windowsのインストール]]
 ### 2. 
