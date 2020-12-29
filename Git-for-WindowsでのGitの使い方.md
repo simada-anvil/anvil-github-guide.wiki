@@ -72,28 +72,67 @@ Untracked files:  ※追加ファイルの一覧
 ```
 <br>
 
-### 2.2. 置いたファイルをインデックスに追加しよう。
+### 2.2. 置いたファイルをステージに追加しよう。
 リポジトリにコミットする前にコミット対象として追加する必要があります。  
-コミット対象の事をインデックスと言います。  
+コミット対象の事をステージと言います。  
 ちなみにこの作業は既に追加済みのファイルも行う必要があります。（コミット対象ファイルを選択できるようにするための機能<br><br>
-下記を実行することでインデックスにファイル追加できます。
+下記を実行することでステージにファイル追加できます。
 <br>
 ```
 git add wiki/image/testFile.txt
 ```
 <br>
 
-* インデックスの追加後のリポジトリの状態を確認してみましょう。
-
+* ステージの追加後のリポジトリの状態を確認してみましょう。  
+  ファイル追加が反映されているのがわかると思います。（画面上だと緑色になるので。
 ```
 >git status
 ~
-Changes to be committed:　　　　　　　※インデックスに追加したファイル
+Changes to be committed:　　　　　　　
   (use "git restore --staged <file>..." to unstage)
-        new file:   wiki/image/testFile.txt
+        new file:   wiki/image/testFile.txt ※インデックスに追加したファイル
 
-Changes not staged for commit: 　　　　※未追加のファイル
+Changes not staged for commit: 　　　　
   (use "git add <file>..." to update what will be committed)
   (use "git restore <file>..." to discard changes in working directory)
-        modified:   README.md
+        modified:   README.md               ※未追加のファイル
 ```
+<br>
+
+* git addコマンドは他にも下記のような使用方法があります。
+```
+git add *.html images/*.png （「*.html」と「images/*.png」をインデックスに追加する）
+
+git add .                    (カレントディレクトリの全てのファイルをインデックスに追加する）
+
+git add -n .                （「git add .」でどのファイルが対象となるかを表示する）
+```
+<br>
+
+* git add したファイルを取り消す場合は下記のコマンドを使用します。
+```
+git reset HEAD               （全て取り消す場合）
+
+git reset HEAD ファイル名     （ファイル単位で取り消す場合）
+```
+<br>
+
+### 2.2. 追加したファイルをコミットしてみよう
+コミットすることでようやくリポジトリに履歴として反映されます。  
+コミットしてしまうとその後の取り消しがやや面倒になりますので、コミット前によく確認しておきましょう。<br><br>
+
+下記コマンドでコミット実行できます。「-m」パラメータ以降は履歴に添付するコメントです。  
+コメントは通常、その履歴での変更内容を記述しますが、今回は初回なのでこんな感じのコメントにしてます。  
+なお、「-m」は省略するとコメントを入力するだけなのにViが起動して入力を求められるので、基本的に付けるものと思った方がいいです。  
+
+```
+git commit -m '初回コミット'
+```
+<br><br>
+
+以上でローカルでのリポジトリの作成から初回コミットが完了しました。  
+コミットを繰り返すことで以降履歴が作成されていきます。  
+習慣にするようにしましょう。<br><br>
+
+
+
